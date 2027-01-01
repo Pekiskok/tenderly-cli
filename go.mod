@@ -1,6 +1,6 @@
 module github.com/tenderly/tenderly-cli
 
-go 1.18
+go 1.25.0
 
 require (
 	github.com/badoux/checkmail v0.0.0-20181210160741-9661bd69e9ad
@@ -66,7 +66,7 @@ require (
 	golang.org/x/crypto v0.0.0-20210921155107-089bfa567519 // indirect
 	golang.org/x/net v0.4.0 // indirect
 	golang.org/x/sys v0.3.0 // indirect
-	golang.org/x/text v0.5.0 // indirect
+	golang.org/x/text v0.39.0 // indirect
 	gopkg.in/ini.v1 v1.66.2 // indirect
 	gopkg.in/warnings.v0 v0.1.2 // indirect
 	gopkg.in/yaml.v2 v2.4.0 // indirect
